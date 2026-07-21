@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>منصة المنطق التفاعلي | تعلم الاستدلالات والمغالطات المنطقية</title>
+  <meta name="description" content="منصة تفاعلية حديثة وعصرية باللغة العربية لتعلم المنطق التفكيري، الاستدلال الاستنباطي والاستقراطي، وكشف المغالطات المنطقية واختبار مهارات التفكير النقدي.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <a href="#" class="logo-container">
+      <div class="logo-icon">⚖️</div>
+      <div class="logo-text">
+        <h1>المنطق التفاعلي</h1>
+        <span>Interactive Logic & Reason</span>
+      </div>
+    </a>
+    
+    <nav>
+      <ul class="nav-links">
+        <li>
+          <button class="nav-btn active" data-view="overview">
+            <span>🏠 الرئيسية</span>
+          </button>
+        </li>
+        <li>
+          <button class="nav-btn" data-view="inferences">
+            <span>🧠 الاستدلالات</span>
+          </button>
+        </li>
+        <li>
+          <button class="nav-btn" data-view="fallacies">
+            <span>📚 المغالطات المنطقية</span>
+          </button>
+        </li>
+        <li>
+          <button class="nav-btn" data-view="quiz">
+            <span>🎯 الاختبار التفاعلي</span>
+          </button>
+        </li>
+        <li>
+          <button class="nav-btn" data-view="analyzer">
+            <span>🧪 مسبار الحجج</span>
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main View Container -->
+  <main class="main-content">
+
+    <!-- 1. OVERVIEW VIEW -->
+    <section id="view-overview" class="view-section active">
+      <!-- Hero Card -->
+      <div class="hero-card">
+        <div>
+          <div class="hero-badge">✨ رحلتك نحو التفكير النقدي والرصين</div>
+          <h2 class="hero-title">تعلم فن المنطق واكتشف المغالطات الفكرية</h2>
+          <p class="hero-description">
+            المنطق ليس مجرد ترف فكري، بل هو الدرع الوقائي لعقلك في عصر المعلومات المضللة. اكتشف قواعد الاستدلال الصارم، وتعرف على حيل المغالطات الشائعة وكيف ترد عليها بثبات وعقلانية.
+          </p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" onclick="document.querySelector('[data-view=\'quiz\']').click()">
+              🎯 ابدأ الاختبار التفاعلي الآن
+            </button>
+            <button class="btn btn-secondary" onclick="document.querySelector('[data-view=\'fallacies\']').click()">
+              📖 تصفح موسوعة المغالطات
+            </button>
+          </div>
+        </div>
+
+        <div class="daily-box">
+          <div class="daily-title">
+            <span>💡</span>
+            <span>مغالطة اليوم المتجددة</span>
+          </div>
+          <div id="daily-fallacy-content" class="daily-content">
+            <!-- Dynamic Content via JS -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Feature Highlights Grid -->
+      <div class="section-header">
+        <h2>روافد المنطق والتفكير النقدي</h2>
+        <p>استكشف المحاور الأساسية المصممة لبناء تفكير رصين ومنطقي</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="glass-card" onclick="document.querySelector('[data-view=\'inferences\']').click()" style="cursor: pointer;">
+          <div class="card-header-icon">🧠</div>
+          <span class="card-tag">اليقين والاحتمال</span>
+          <h3>أنواع الاستدلالات المنطقية</h3>
+          <p>تعرف على الفرق الجوهري بين الاستنباط اليقيني، الاستقراء الاحتمالي، والترجيح التفسيري وكيف تُبنى الحجة الصحيحة.</p>
+        </div>
+
+        <div class="glass-card" onclick="document.querySelector('[data-view=\'fallacies\']').click()" style="cursor: pointer;">
+          <div class="card-header-icon">🛡️</div>
+          <span class="card-tag">الحصانة الفكرية</span>
+          <h3>موسوعة المغالطات المنطقية</h3>
+          <p>أكثر من 15 مغالطة مع أمثلة حية من النقاشات اليومية، وشرح استراتيجيات الرد المفحم على كل مغالطة.</p>
+        </div>
+
+        <div class="glass-card" onclick="document.querySelector('[data-view=\'quiz\']').click()" style="cursor: pointer;">
+          <div class="card-header-icon">🎮</div>
+          <span class="card-tag">التحدي والتقييم</span>
+          <h3>اختبار كشف المغالطات</h3>
+          <p>ختبر نفسك في سيناريوهات واقية تفاعلية وحصل على تقييم فوري لمستوى مهارات التفكير النقدي لديك.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. INFERENCES VIEW -->
+    <section id="view-inferences" class="view-section">
+      <div class="section-header">
+        <h2>🧠 الاستدلالات المنطقية (Logical Inferences)</h2>
+        <p>طرق وبناء الحجج المنطقية السليمة من المقدمات حتى الوصول للنتائج</p>
+      </div>
+
+      <div id="inferences-grid" class="grid-3">
+        <!-- Rendered dynamically from JS -->
+      </div>
+    </section>
+
+    <!-- 3. FALLACIES VIEW -->
+    <section id="view-fallacies" class="view-section">
+      <div class="section-header">
+        <h2>📚 موسوعة المغالطات المنطقية (Fallacies Catalog)</h2>
+        <p>احمِ تفكيرك واكتشف الخدع والحيل غير المنطقية في النقاشات</p>
+      </div>
+
+      <!-- Toolbar Search and Filters -->
+      <div class="toolbar">
+        <div class="search-input-wrapper">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="fallacy-search" class="search-input" placeholder="ابحث عن اسم المغالطة، كلمة دالة، أو مثال...">
+        </div>
+        <div id="filter-chips" class="filter-chips">
+          <!-- Dynamic Chips via JS -->
+        </div>
+      </div>
+
+      <div id="fallacies-grid" class="grid-3">
+        <!-- Rendered dynamically from JS -->
+      </div>
+    </section>
+
+    <!-- 4. QUIZ VIEW -->
+    <section id="view-quiz" class="view-section">
+      <div class="quiz-container">
+        
+        <!-- Quiz Intro Card -->
+        <div id="quiz-intro" class="quiz-card" style="text-align: center;">
+          <div class="card-header-icon" style="margin: 0 auto 1.5rem; width: 70px; height: 70px; font-size: 2.2rem;">🎯</div>
+          <h2 style="font-size: 2rem; font-weight: 800; margin-bottom: 1rem; color: #fff;">اختبار التفكير النقدي والمغالطات</h2>
+          <p style="color: var(--text-muted); font-size: 1.05rem; line-height: 1.8; max-width: 600px; margin: 0 auto 2rem;">
+            ستواجه مجموعة من السيناريوهات والمواقف اليومية المأخوذة من الحوارات، والمناظرات، والمقالات. حدد نوع الاستدلال أو المغالطة المنطقية المرتكبة فوراً.
+          </p>
+          <button id="btn-start-quiz" class="btn btn-primary" style="padding: 1rem 2.5rem; font-size: 1.1rem;">
+            🚀 ابدأ التحدي الآن
+          </button>
+        </div>
+
+        <!-- Quiz Body -->
+        <div id="quiz-body" class="quiz-card" style="display: none;">
+          <div class="quiz-progress-bar">
+            <div id="quiz-progress-fill" class="quiz-progress-fill"></div>
+          </div>
+
+          <div class="quiz-meta">
+            <span id="quiz-meta-count">السؤال 1 من 8</span>
+            <span id="quiz-meta-score">النقاط: 0</span>
+          </div>
+
+          <h3 id="quiz-question" class="quiz-question-title">نص السؤال يظهر هنا...</h3>
+
+          <div id="quiz-options" class="options-list">
+            <!-- Rendered dynamically -->
+          </div>
+
+          <div id="explanation-box" class="explanation-box">
+            <h4>💡 الشرح والتوضيح المنطقي:</h4>
+            <p>التفسير يظهر هنا...</p>
+          </div>
+
+          <div style="text-align: left;">
+            <button id="quiz-next-btn" class="btn btn-primary" style="display: none;">
+              السؤال التالي ⬅️
+            </button>
+          </div>
+        </div>
+
+        <!-- Quiz Results -->
+        <div id="quiz-results" class="quiz-card" style="display: none;">
+          <div class="quiz-results">
+            <div class="score-badge">
+              <span id="score-number" class="score-number">0%</span>
+              <span class="score-label">النتيجة النهائية</span>
+            </div>
+
+            <h3 style="font-size: 1.6rem; color: #fff; margin-bottom: 1rem;">اكتمال الاختبار!</h3>
+            <p id="results-eval-text" style="color: var(--text-muted); font-size: 1.1rem; line-height: 1.7; margin-bottom: 2rem; max-width: 500px; margin-right: auto; margin-left: auto;">
+              التقييم يظهر هنا...
+            </p>
+
+            <button id="btn-restart-quiz" class="btn btn-primary">
+              🔄 إعادة خوض الاختبار
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 5. ARGUMENT ANALYZER VIEW -->
+    <section id="view-analyzer" class="view-section">
+      <div class="section-header">
+        <h2>🧪 مسبار الحجج التفاعلي الذكي (AI Argument Analyzer)</h2>
+        <p>محلل ذكي مدعوم بالذكاء الاصطناعي (Groq LLaMA-3.3 70B) لتفكيك الحجج وتحليل المغالطات بدقة عالية</p>
+      </div>
+
+      <div class="analyzer-card">
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; margin-bottom: 1rem; gap: 0.5rem;">
+          <h3 style="color: #fff; font-size: 1.2rem;">ادخل النص أو الحجة للتحليل بالذكاء الاصطناعي:</h3>
+          <span style="font-size: 0.75rem; background: rgba(99, 102, 241, 0.2); color: var(--accent-cyan); border: 1px solid rgba(99, 102, 241, 0.4); padding: 0.25rem 0.75rem; border-radius: var(--radius-full); font-weight: 700;">
+            ⚡ Groq AI Connected
+          </span>
+        </div>
+
+        <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1rem;">
+          اكتب حجة منطقية أو اختر أحد النماذج الجاهزة أدناه للتجربة السريعة:
+        </p>
+
+        <!-- Preset Examples Chips -->
+        <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1rem;">
+          <button class="chip" onclick="loadAnalyzerPreset(1)">📌 نموذج 1: استدلال سليـم</button>
+          <button class="chip" onclick="loadAnalyzerPreset(2)">⚠️ نموذج 2: مغالطة شخصنة</button>
+          <button class="chip" onclick="loadAnalyzerPreset(3)">⚠️ نموذج 3: مغالطة رجل القش</button>
+        </div>
+
+        <textarea id="analyzer-text" class="analyzer-input" placeholder="اكتب أو الصق الحجة هنا... (مثال: بما أن الجو ممطر، ولأن السماء غائمة، إذاً ستبتل الأرض)"></textarea>
+
+        <!-- API Settings Toggle / Collapsible -->
+        <details style="margin-top: 0.75rem; font-size: 0.85rem; color: var(--text-muted);" open>
+          <summary style="cursor: pointer; color: var(--accent-cyan); font-weight: 600;">⚙️ إعدادات المفتاح (Groq API Key) — 🔒 محمي وآمن محلياً</summary>
+          <div style="margin-top: 0.5rem; display: flex; flex-direction: column; gap: 0.4rem;">
+            <input type="password" id="groq-api-key" class="search-input" style="padding: 0.55rem 0.85rem; font-size: 0.85rem;" value="" placeholder="أدخل مفتاح Groq API الخاص بك هنا (gsk_...)...">
+            <span style="font-size: 0.75rem; color: var(--text-dim);">💡 يتم حفظ المفتاح في ذاكرة متصفحك المحلية (LocalStorage) فقط ولا يتم مشاركته إطلاقاً عند الرفع لـ GitHub.</span>
+          </div>
+        </details>
+
+        <div style="margin-top: 1.25rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+          <button id="btn-analyze-arg" class="btn btn-primary" style="padding: 0.85rem 2rem;">
+            🤖 تفكيك وتحليل بالذكاء الاصطناعي (Groq AI)
+          </button>
+          <button class="btn btn-secondary" onclick="document.getElementById('analyzer-text').value=''; document.getElementById('analyzer-output').innerHTML='';" style="padding: 0.6rem 1.2rem; font-size: 0.85rem;">
+            🗑️ مسح النص
+          </button>
+        </div>
+
+        <div id="analyzer-output" class="analyzer-output" style="margin-top: 1.5rem;">
+          <span style="color: var(--text-dim); font-size: 0.9rem;">النتائج والتحليل الذكي المفصل سيظهر هنا فور الضغط على زر التحليل...</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>منصة المنطق التفاعلي &copy; 2026 — تم التصميم بأعلى معايير التفكير النقدي والواجهات الحديثة.</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
